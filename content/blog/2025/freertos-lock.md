@@ -1,15 +1,14 @@
 ---
 date: 2025-02-19
+title: FreeRTOS中的锁
 description: 本文介绍了FreeRTOS中用于多任务同步的几种锁机制。内容涵盖了用于保护共享资源的互斥锁（Mutexes），其特点是支持优先级继承以避免优先级反转。此外，还讲解了用于简单同步的二值信号量、控制资源数量的计数信号量以及用于复杂状态管理的事件组。
 tags: ["FreeRTOS", "Lock", "Mutex"]
 ---
 
-# FreeRTOS中的锁
-
 在FreeRTOS中，锁(locks)主要用于在多任务环境中同步访问共享资源，防止多个任务同时访问资源引发冲突。
 FreeRTOS提供了几种不同的锁机制，每种锁都有其特定的使用场景和作用。
 
-## 互斥锁(Mutexes) 
+## 互斥锁(Mutexes)
 
 互斥锁用于任务间的互斥访问，通常用来保护共享资源，确保同一时间只有一个任务能够访问资源，避免数据竞争。
 
@@ -57,7 +56,7 @@ void vTask2(void *pvParameters) {
 int main() {
     // 创建互斥锁
     xMutex = xSemaphoreCreateMutex();
-    
+
     if (xMutex != NULL) {
         // 创建两个任务
         xTaskCreate(vTask1, "Task1", 1000, NULL, 1, NULL);
@@ -68,7 +67,7 @@ int main() {
         // 创建互斥锁失败
         printf("Failed to create mutex\n");
     }
-    
+
     return 0;
 }
 ```
@@ -91,5 +90,3 @@ int main() {
 事件组允许多个任务等待不同的标志位或者一个组合条件（例如：多个条件满足才继续执行）。
 比较适用于需要多个任务同步或触发条件的场景。
 通常用于任务间的复杂同步（例如多个任务的状态变化）。
-
-

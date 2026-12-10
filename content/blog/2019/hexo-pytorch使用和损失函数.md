@@ -1,14 +1,11 @@
 ---
 date: 2019-07-26
 tags: ["PyTorch", "Loss Function"]
+title: pytorch使用和损失函数
 description: 本文总结了PyTorch框架中的常用操作和损失函数。内容首先介绍了激活函数和BatchNorm2d等层，以及`normalize`, `cat`, `stack`等张量操作。接着，详细列举并解释了多种损失函数，如L1Loss, MSELoss, CrossEntropyLoss, NLLLoss, BCELoss, HingeEmbeddingLoss, CosineEmbeddingLoss等，并给出了它们的数学公式，为PyTorch使用者提供了全面的参考。
 ---
 
-# pytorch使用和损失函数
-
-
-
-# 激励函数
+## 激励函数
 
 ```python
 #激活函数
@@ -45,14 +42,16 @@ torch.chunk() #张量分块
 torch.split(tensor, split_size_or_sections, dim=0) #张量分块
 ```
 
-# 损失函数
+## 损失函数
 
 L1Loss
+
 ```python
 torch.nn.L1Loss(size_average=None, reduce=None, reduction='mean')
 ```
 
 MSELoss
+
 ```python
 torch.nn.MSELoss(size_average=None, reduce=None, reduction='mean')
 ```
@@ -60,6 +59,7 @@ torch.nn.MSELoss(size_average=None, reduce=None, reduction='mean')
 CrossEntropyLoss
 
 交叉熵损失函数,多分类
+
 ```python
 torch.nn.CrossEntropyLoss(weight=None, size_average=None, ignore_index=-100, reduce=None, reduction='mean')
 
@@ -69,11 +69,13 @@ torch.nn.CTCLoss(blank=0, reduction='mean', zero_infinity=False)
 NLLLoss
 
 负对数似然损失函数(Negative Loss Likelihood),多分类
+
 ```python
 torch.nn.NLLLoss(weight=None, size_average=None, ignore_index=-100, reduce=None, reduction='mean')
 ```
 
 PoissonNLLLoss
+
 ```python
 torch.nn.PoissonNLLLoss(log_input=True, full=False, size_average=None, eps=1e-08, reduce=None, reduction='mean')
 ```
@@ -81,6 +83,7 @@ torch.nn.PoissonNLLLoss(log_input=True, full=False, size_average=None, eps=1e-08
 KLDivLoss
 
 KL散度,又叫相对熵,计算两个分布之间的距离,越相近越接近零
+
 ```python
 torch.nn.KLDivLoss(size_average=None, reduce=None, reduction='mean')
 ```
@@ -88,6 +91,7 @@ torch.nn.KLDivLoss(size_average=None, reduce=None, reduction='mean')
 BCELoss
 
 二分类用的交叉熵
+
 ```python
 torch.nn.BCELoss(weight=None, size_average=None, reduce=None, reduction='mean')
 ```
@@ -95,6 +99,7 @@ torch.nn.BCELoss(weight=None, size_average=None, reduce=None, reduction='mean')
 BCEWithLogitsLoss
 
 增加了一个Sigmoid层
+
 ```python
 torch.nn.BCEWithLogitsLoss(weight=None, size_average=None, reduce=None, reduction='mean', pos_weight=None)
 ```
@@ -102,6 +107,7 @@ torch.nn.BCEWithLogitsLoss(weight=None, size_average=None, reduce=None, reductio
 MarginRankingLoss
 
 评价相似度的损失
+
 ```python
 torch.nn.MarginRankingLoss(margin=0.0, size_average=None, reduce=None, reduction='mean')
 ```
@@ -109,6 +115,7 @@ torch.nn.MarginRankingLoss(margin=0.0, size_average=None, reduce=None, reduction
 HingeEmbeddingLoss
 
 用于学习非线性嵌入或半监督学习
+
 ```python
 torch.nn.HingeEmbeddingLoss(margin=1.0, size_average=None, reduce=None, reduction='mean')
 ```
@@ -116,6 +123,7 @@ torch.nn.HingeEmbeddingLoss(margin=1.0, size_average=None, reduce=None, reductio
 MultiLabelMarginLoss
 
 多类别多分类的Hinge损失
+
 ```python
 torch.nn.MultiLabelMarginLoss(size_average=None, reduce=None, reduction='mean')
 ```
@@ -127,6 +135,7 @@ $ 0 \leq y[j] \leq \text{x.size}(0)-1 $,$i \neq y[j] $
 SmoothL1Loss
 
 也叫Huber Loss,误差在(-1,1)上是平方损失,其他情况是L1损失
+
 ```python
 torch.nn.SmoothL1Loss(size_average=None, reduce=None, reduction='mean')
 ```
@@ -134,6 +143,7 @@ torch.nn.SmoothL1Loss(size_average=None, reduce=None, reduction='mean')
 SoftMarginLoss
 
 多标签二分类问题
+
 ```python
 torch.nn.SoftMarginLoss(size_average=None, reduce=None, reduction='mean')
 ```
@@ -141,6 +151,7 @@ torch.nn.SoftMarginLoss(size_average=None, reduce=None, reduction='mean')
 MultiLabelSoftMarginLoss
 
 多标签多分类
+
 ```python
 torch.nn.MultiLabelSoftMarginLoss(weight=None, size_average=None, reduce=None, reduction='mean')
 ```
@@ -151,6 +162,7 @@ $ y[i] \in \lbrace 0, \; 1 \rbrace $
 CosineEmbeddingLoss
 
 余玄相似度损失
+
 ```python
 torch.nn.CosineEmbeddingLoss(margin=0.0, size_average=None, reduce=None, reduction='mean')
 ```
@@ -158,6 +170,7 @@ torch.nn.CosineEmbeddingLoss(margin=0.0, size_average=None, reduce=None, reducti
 MultiMarginLoss
 
 多分类的Hinge损失
+
 ```python
 torch.nn.MultiMarginLoss(p=1, margin=1.0, weight=None, size_average=None, reduce=None, reduction='mean')
 ```
@@ -165,6 +178,7 @@ torch.nn.MultiMarginLoss(p=1, margin=1.0, weight=None, size_average=None, reduce
 其中$x \in \lbrace 0, \; \cdots , \; \text{x.size}(0) - 1 \rbrace $,$ i \neq y $
 
 TripletMarginLoss
+
 ```python
 torch.nn.TripletMarginLoss(margin=1.0, p=2.0, eps=1e-06, swap=False, size_average=None, reduce=None, reduction='mean')
 ```

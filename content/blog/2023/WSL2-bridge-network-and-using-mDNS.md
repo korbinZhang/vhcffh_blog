@@ -1,10 +1,9 @@
 ---
 date: 2023-01-19
+title: WSL2 启用桥接网络并开启 mDNS
 description: 本文介绍了如何为WSL2启用桥接网络模式，使其获得独立的局域网IP。内容包括在Hyper-V中创建虚拟交换机、修改`.wslconfig`文件。同时，还讲解了如何在WSL2中安装并启用`avahi-daemon`服务，以实现通过mDNS（如`wsl.local`）进行主机名访问。
 tags: ["WSL2", "Network", "mDNS"]
 ---
-
-# WSL2 启用桥接网络并开启 mDNS
 
 1. WSL2 启用桥接网络
 
@@ -58,6 +57,6 @@ PS C:\Users\fly92> ping wsl
     最短 = 0ms，最长 = 0ms，平均 = 0ms
 ```
 
-### 参考
+## 参考
 
 1. [WSL 中的高级设置配置](https://learn.microsoft.com/zh-cn/windows/wsl/wsl-config)

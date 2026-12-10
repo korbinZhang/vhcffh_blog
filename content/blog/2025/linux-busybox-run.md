@@ -1,10 +1,9 @@
 ---
 date: 2025-03-11
+title: qemu 运行 busybox
 description: 本文介绍了如何编译BusyBox并将其作为根文件系统，通过QEMU运行自定义编译的Linux内核。内容涵盖了下载BusyBox源码、配置静态编译、解决编译错误、打包生成initramfs.cpio.gz文件，以及最终使用QEMU加载内核和根文件系统的完整命令和步骤。
 tags: ["Linux", "BusyBox", "QEMU"]
 ---
-
-# qemu 运行 busybox
 
 在[上篇文章](./git-linux-build.md)中，通过编译linux内核，编写简单的C程序，实现基于内核运行程序。本篇文章实现在linux内核上运行busybox。
 
@@ -26,6 +25,7 @@ make defconfig
 ```
 
 通过 `menuconfig` 配置static编译
+
 ```bash
 Busybox Settings  --->
     Build Options  --->
@@ -68,7 +68,6 @@ make: *** [Makefile:444: menuconfig] Error 2
  EOF
 +exit 0
 ```
-
 
 编译
 
@@ -182,4 +181,3 @@ mknod dev/tty3 c 4 2
 mknod dev/tty4 c 4 2
 find . | cpio -o -H newc | gzip > initramfs.cpio.gz
 ```
-

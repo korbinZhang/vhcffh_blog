@@ -1,10 +1,9 @@
 ---
 date: 2026-02-09
+title: Linux自动挂载硬盘并共享
 description: 记录Linux下自动挂载硬盘，并通过smb共享到局域网的方法。
 tags: ["Linux", "Samba", "SMB", "Mount"]
 ---
-
-# Linux自动挂载硬盘并共享
 
 记录linux下自动挂载硬盘，并通过smb共享到网络中。
 
@@ -20,6 +19,7 @@ tags: ["Linux", "Samba", "SMB", "Mount"]
    /dev/sda1: UUID="5a9e8d37-1d53-45d1-b724-2695d70477f0" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="075b7ae2-de80-4a87-8c01-f028b9ad8cf0"
    /dev/zram0: LABEL="zram0" UUID="a7f80131-092f-412c-ae98-dec1724993ed" TYPE="swap"
    ```
+
 2. 修改 `/etc/fstab`实现启动自动挂载
 
    ```bash
@@ -51,4 +51,3 @@ tags: ["Linux", "Samba", "SMB", "Mount"]
    ```bash
    sudo systemctl restart smb.service
    ```
-

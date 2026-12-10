@@ -435,11 +435,6 @@
   },
   {
     "type": "file",
-    "name": "2017/hexo-CentOS自带python26升级到27",
-    "label": "CentOS自带python26升级到27"
-  },
-  {
-    "type": "file",
     "name": "2017/hexo-C实现简单TCP通信",
     "label": "C实现简单TCP通信"
   },
@@ -522,10 +517,5 @@
     "type": "file",
     "name": "2017/hexo-谷歌浏览器运行安卓APK",
     "label": "谷歌浏览器运行安卓APK"
-  },
-  {
-    "type": "file",
-    "name": "2017/hexo-批处理for循环使用",
-    "label": "批处理for循环使用"
   }
 ]

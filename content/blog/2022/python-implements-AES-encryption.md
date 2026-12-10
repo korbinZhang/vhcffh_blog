@@ -1,12 +1,11 @@
 ---
 date: 2022-11-13
+title: python 实现 AES 加密
 description: "本文介绍了高级加密标准（AES）算法，并用Python进行了实现。内容阐述了AES作为DES替代标准的发展背景，详细讲解了其核心原理，包括密钥扩展、S盒变换、行变换、列变换等加密步骤，并提供了完整的加密和解密Python代码。"
 tags: ["Python", "AES", "Cryptography"]
 ---
 
-# python 实现 AES 加密
-
-摘要：作为新一代的加密标准，AES 旨在取代 [DES](https://blog.vhcffh.com/python-implements-des-encryption/)，以适应当今分布式开放网络对数据加密安全性的要求。
+摘要：作为新一代的加密标准，AES 旨在取代 [DES](https://www.vhcffh.com/2022/python-implements-des-encryption)，以适应当今分布式开放网络对数据加密安全性的要求。
 本文在分析了 AES 加密原理的基础上着重说明了算法实现的具体步骤，并用 python 实现了对字符串的加密和解密。
 
 ## AES 介绍

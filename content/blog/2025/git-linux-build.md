@@ -1,10 +1,9 @@
 ---
 date: 2025-03-04
+title: Git下载构建Linux
 description: 本文介绍了从Git下载、配置、编译并运行最新Linux内核的全过程。内容涵盖了使用`git clone`获取源码，通过`make menuconfig`进行配置，以及交叉编译arm64内核的步骤。文章还解决了内核启动时因缺少根文件系统而导致的"Kernel panic"问题，并演示了如何制作并挂载一个简单的initramfs。
 tags: ["Git", "Linux", "QEMU"]
 ---
-
-# Git下载构建Linux
 
 在本文中，我将介绍如何使用 Git 从官方仓库下载最新版 Linux 内核源码，然后进行配置、编译构建并安装。无论你是开发者、系统管理员还是 Linux 爱好者，这篇文章都能为你提供详细的步骤。
 
@@ -84,7 +83,7 @@ qemu-system-aarch64 -machine virt -cpu cortex-a53  -nographic -smp 1 -m 2048 -ke
 
 可以看到启动成功，但是没有挂载上文件系统，就`kernel panic`
 
-```bash
+```bash height="400"
 ❯ qemu-system-aarch64 -machine virt -cpu cortex-a53  -nographic -smp 1 -m 2048 -kernel arch/arm64/boot/Image
 [    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd034]
 [    0.000000] Linux version 6.14.0-rc5-00013-g99fa936e8e4f (frey@wsl) (aarch64-linux-gnu-gcc (GCC) 14.2.0, GNU ld (GNU Binutils) 2.43) #2 SMP PREEMPT Mon Mar 10 22:25:13 CST 2025
@@ -384,7 +383,6 @@ make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j6
 ### 制作根文件系统
 
 创建一个文件夹`initramfs`作为系统根目录，然后创建一个可执行程序`init.c
-
 
 ```c
 // initramfs/init.c

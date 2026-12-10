@@ -1,10 +1,9 @@
 ---
 date: 2025-05-15
+title: Hugging Face 模型简介
 description: "本文是一份Hugging Face模型格式加载与推理指南。内容按文件类型分类，详细说明了PyTorch(.bin)、Safetensors、TensorFlow(.h5)、ONNX、GGUF等多种模型格式的加载方式和推理方法，并为每种格式提供了具体的代码示例，帮助开发者快速上手使用不同框架的模型。"
 tags: ["Hugging Face", "Model", "PyTorch", "TensorFlow"]
 ---
-
-# Hugging Face 模型简介
 
 下面是 Hugging Face 上各种**模型格式对应的加载方式和推理方法**，本文按文件类型分类说明，并给出具体代码示例：
 
@@ -17,7 +16,7 @@ tags: ["Hugging Face", "Model", "PyTorch", "TensorFlow"]
 - GGUF（llama.cpp）
 - 分词器（Tokenizer）
 
-## ✅ 1. PyTorch (`.bin`, `.pt`, `.pth`)
+## 1. PyTorch (`.bin`, `.pt`, `.pth`)
 
 ### 使用 Hugging Face Transformers：
 
@@ -32,7 +31,7 @@ outputs = model(**inputs)
 
 > `model_dir/` 目录中需要包含：`pytorch_model.bin` + `config.json` + tokenizer 文件
 
-## ✅ 2. Safetensors (`.safetensors`)
+## 2. Safetensors (`.safetensors`)
 
 等价于 PyTorch 权重，但更安全。Transformers 会自动识别，无需特殊处理。
 
@@ -52,7 +51,7 @@ model = MyModel()
 model.load_state_dict(state_dict)
 ```
 
-## ✅ 3. TensorFlow / Keras (`.h5`, `.pb`, `.ckpt`)
+## 3. TensorFlow / Keras (`.h5`, `.pb`, `.ckpt`)
 
 ### Keras `.h5`：
 
@@ -72,7 +71,7 @@ model = tf.saved_model.load("saved_model_directory/")
 result = model(input_tensor)
 ```
 
-## ✅ 4. Flax / JAX (`.msgpack`)
+## 4. Flax / JAX (`.msgpack`)
 
 需要使用 `transformers` 的 Flax 模型接口：
 
@@ -82,7 +81,7 @@ from transformers import FlaxAutoModel
 model = FlaxAutoModel.from_pretrained("model_dir/")
 ```
 
-## ✅ 5. ONNX (`.onnx`)
+## 5. ONNX (`.onnx`)
 
 使用 `onnxruntime` 推理：
 
@@ -95,7 +94,7 @@ inputs = {"input_ids": np.array([[101, 102]])}
 outputs = session.run(None, inputs)
 ```
 
-## ✅ 6. TensorFlow\.js (`model.json` + `.bin`)
+## 6. TensorFlow\.js (`model.json` + `.bin`)
 
 在 **浏览器中运行**：
 
@@ -110,7 +109,7 @@ outputs = session.run(None, inputs)
 </script>
 ```
 
-## ✅ 7. GGUF (`.gguf`)
+## 7. GGUF (`.gguf`)
 
 用于 **llama.cpp** 项目中的大语言模型：
 
@@ -129,7 +128,7 @@ llm = Llama(model_path="model.gguf")
 output = llm("Hello world", max_tokens=50)
 ```
 
-## ✅ 8. 分词器（Tokenizer）
+## 8. 分词器（Tokenizer）
 
 Hugging Face 的 `transformers` 和 `tokenizers` 均可自动加载：
 
@@ -146,7 +145,7 @@ inputs = tokenizer("文本", return_tensors="pt")
 - `merges.txt`
 - `sentencepiece.model` 等
 
-## 🧠 小结
+## 小结
 
 | 文件类型       | 加载方法                                      |
 | -------------- | --------------------------------------------- |

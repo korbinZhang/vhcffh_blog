@@ -1,5 +1,5 @@
 ---
-title: '修复 WSL 网络配置错误 0x8007054f'
+title: "修复 WSL 网络配置错误 0x8007054f"
 date: 2025-11-29
 tags: ["WSL", "Network", "Windows"]
 ---
@@ -47,5 +47,6 @@ wsl -d <你的发行版名称>
 ### 检查 Hyper-V 和相关功能
 
 确保 Windows 功能中的 Hyper-V 和 Virtual Machine Platform 已启用。如果未启用，可以通过以下步骤操作：
+
 1. 打开“控制面板” > “程序” > “启用或关闭 Windows 功能”。
 2. 勾选 Hyper-V 和 虚拟机平台，然后重启系统。

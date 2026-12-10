@@ -1,5 +1,5 @@
 ---
-title: 'FreeRTOS 内存管理方案'
+title: "FreeRTOS 内存管理方案"
 date: 2025-12-17
 tags: ["FreeRTOS", "Memory"]
 ---

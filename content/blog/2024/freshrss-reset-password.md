@@ -1,10 +1,9 @@
 ---
 date: 2024-07-06
+title: FreshRSS 重置密码
 description: 本文介绍了如何重置FreshRSS的用户密码。由于密码Hash存储在配置文件中，可通过Python的`bcrypt`库生成一个新的Hash值，替换掉`<freshrss-root>/data/users/<user-name>/config.php`文件中的旧`passwordHash`，即可用新密码登录。
 tags: ["FreshRSS", "Password"]
 ---
-
-# FreshRSS 重置密码
 
 FreshRSS 的用户密码没有存储在数据库中
 
@@ -31,4 +30,3 @@ bcrypt.hashpw(b'12345678',bcrypt.gensalt())
 因为 salt 不同，每次生成的 hash 值也不一样
 
 替换后，用密码 `12345678` 即可登录，登陆后不要忘了配置新的密码
-

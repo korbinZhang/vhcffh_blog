@@ -2,7 +2,7 @@
 title: 深入理解FreeRTOS任务调度与上下文切换
 date: 2025-08-05
 description: 本文深入剖析了FreeRTOS的任务调度核心机制。内容从任务状态、调度器原理讲起，重点详细拆解了任务切换（Context Switch）的全过程，图文并茂地解释了任务堆栈（Stack）的变化，以及SP、PC、LR等关键寄存器在上下文保存与恢复中的作用，帮助读者透彻理解FreeRTOS多任务并发的底层实现。
-tags: ['FreeRTOS', 'RTOS', 'Scheduler', 'ARM']
+tags: ["FreeRTOS", "RTOS", "Scheduler", "ARM"]
 outline: true
 ---
 

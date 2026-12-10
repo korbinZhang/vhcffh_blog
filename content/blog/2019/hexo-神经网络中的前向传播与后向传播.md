@@ -1,14 +1,17 @@
 ---
 date: 2019-07-10
 tags: ["Neural Network", "Backpropagation"]
+title: 神经网络中的前向传播与后向传播
 description: 本文详细阐述了神经网络中的前向传播和后向传播算法。文章首先通过数学公式清晰地描述了数据在多层神经网络中逐层前向传播的过程。接着，重点推导了后向传播的核心，即如何计算每一层的误差项（δ），并利用链式法则得出了损失函数对权重（W）和偏置（b）的偏导数计算公式，最后给出了参数更新的完整步骤。
 ---
 
-# 神经网络中的前向传播与后向传播
+<div align="center">
 
 ![img](./imgs/7_10_neu.png)
 
-$ f(z) $为激励函数，关于激励函数(又称激活函数)的总结\
+</div>
+
+$ f(z) $为激励函数，关于激励函数(又称激活函数)的总结  
 隐藏层1输入
 
 ```math
@@ -63,7 +66,7 @@ z^{(k+1)}=W^{(k+1)}n^{(k)}+b^{(k+1)}\tag{8}
 n^{(k+1)}= f^{(k+1)}(z{(k+1)})\tag{9}
 ```
 
-对损失函数进行总结<https://blog.csdn.net/lien0906/article/details/78429768>\
+对损失函数进行总结[常见损失函数](http://localhost:3000/blog/2019/hexo-%E5%B8%B8%E8%A7%81%E6%8D%9F%E5%A4%B1%E5%87%BD%E6%95%B0)  
 计算偏导数
 
 ```math
@@ -73,12 +76,11 @@ diag(1,1, \ldots ,1)\tag{10}
 
 列向量对列向量求导参见矩阵中的求导
 
-计算偏导数$\frac {\partial L(y,\widehat y)}{\partial z^{(k)}}\$
-
-偏导数$ \frac {\partial L(y,\widehat y)}{\partial z^{(k)}}\ $
-又称误差项(error term,也称"灵敏度"),一般用$ \delta $
-表示,用$ \delta^{(k)} $
-表示第k层神经元的误差项,其值的大小代表了**第k层神经元对最终总误差的影响大小**
+计算偏导数$\frac {\partial L(y,\widehat y)}{\partial z^{(k)}}$
+偏导数$ \frac {\partial L(y,\widehat y)}{\partial z^{(k)}}$
+又称误差项(error term,也称"灵敏度")
+一般用$ \delta $表示  
+用$ \delta^{(k)} $ 表示第k层神经元的误差项,其值的大小代表了**第k层神经元对最终总误差的影响大小**
 
 ```math
 \begin{align}
@@ -115,6 +117,7 @@ W^{(k)} = W^{(k)} - \alpha(\delta^{(k)}(n^{(k-1)})^T + W^{(k)})\tag{14}
 ```math
 b^{(k)} = b^{(k)}-\alpha\delta^{(k)}\tag{15}
 ```
+
 其中$ \alpha $ 是学习率
 
 后向传播中的正则化,L1正则化,L2正则化

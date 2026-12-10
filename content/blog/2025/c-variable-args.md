@@ -1,5 +1,5 @@
 ---
-title: 'C语言可变参数应用'
+title: "C语言可变参数应用"
 date: 2025-12-24
 tags: ["C", "Programming"]
 ---

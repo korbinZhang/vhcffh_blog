@@ -1,14 +1,12 @@
 ---
 date: 2022-08-02
-description: "本文记录了在两台Windows主机间转移WSL子系统时遇到的网络问题及解决方案。内容涵盖了系统导出导入、因IP地址段不匹配导致的网络重置、防火墙规则配置、DNS解析失败（修改resolv.conf）以及新版Windows下端口直接映射等问题的排查与解决步骤。"
 tags: ["WSL", "Network", "Windows"]
+title: WSL转移后无法入网
+description: "本文记录了在两台Windows主机间转移WSL子系统时遇到的网络问题及解决方案。内容涵盖了系统导出导入、因IP地址段不匹配导致的网络重置、防火墙规则配置、DNS解析失败（修改resolv.conf）以及新版Windows下端口直接映射等问题的排查与解决步骤。"
 ---
 
-# WSL转移后无法入网
-
-
-
 ## 缘由
+
 新组装了一台台式机，需要将笔记本中的WSL子系统导出到新的台式机中，在转移过程中遇到了子系统DNS解析不正常和子系统与Host端口映射问题，在此进行一些记录。
 
 ## 系统导出
@@ -26,11 +24,13 @@ wsl --export Linux linux.tar
 # wsl --import <发行版> <InstallLocation> <FileName> [选项]
 wsl --import Linux d:/Linux/ linux.tar
 ```
+
 尽量按照到非系统盘，保留系统盘空间
 
 ## 网络重置
 
 导入系统后，系统无法联网，首先查看子系统机host的ip地址情况
+
 ```bash
 $ ifconfig
 eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
@@ -122,6 +122,7 @@ sudo chattr +i /etc/resolv.conf
 经排查是进程wslhost.exe的问题，主要是window系统版本不同引起的
 在windows更新中加入预览版体验，跟新系统版本到22H2后wsl的端口直接映射功能就有了，而且增加了子系统的窗口组件，可以直接运行子系统的窗口应用了
 并且要更新wsl
+
 ```cmd
 wsl --update
 ```
@@ -130,7 +131,6 @@ wsl --update
 
 ## 参考
 
-1. [WSL基本命令](https://docs.microsoft.com/zh-cn/windows/wsl/basic-commands) 
+1. [WSL基本命令](https://docs.microsoft.com/zh-cn/windows/wsl/basic-commands)
 2. [旧版 WSL 的手动安装步骤](https://docs.microsoft.com/zh-cn/windows/wsl/install-manual)
 3. [WSL2联网问题](https://blog.vhcffh.com/wp-675/)
-
