@@ -89,7 +89,7 @@ $$Attention(Q, K, V) = softmax\left(\frac{QK^T}{\sqrt{d_k}}\right)V$$
 
 ## 自注意力机制（Self-Attention）
 
-自注意力是注意力机制的一种特殊形式，其中 Query、Key、Value 都来自同一个输入序列 $X$：
+自注意力是注意力机制的一种特殊形式，其中 Query, Key, Value 都来自同一个输入序列 $X$：
 
 $$Q = XW^Q, \quad K = XW^K, \quad V = XW^V$$
 
@@ -143,11 +143,11 @@ $$Attention(Q, K, V) = softmax\left(\frac{QK^T}{\sqrt{d_k}} + M\right)V$$
 
 注意力机制通过 Query-Key-Value 的设计，实现了信息的动态选择和聚合：
 
-| 组件 | 作用 |
-|------|------|
-| Query | 定义"我在寻找什么" |
-| Key | 定义"我是什么" |
-| Value | 定义"我包含什么信息" |
+| 组件       | 作用                   |
+| ---------- | ---------------------- |
+| Query      | 定义"我在寻找什么"     |
+| Key        | 定义"我是什么"         |
+| Value      | 定义"我包含什么信息"   |
 | 注意力权重 | 衡量相关性，决定信息流 |
 
 这种优雅的设计使得模型能够自适应地关注最重要的信息，成为现代深度学习架构的基础组件。
