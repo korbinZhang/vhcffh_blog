@@ -210,7 +210,7 @@ int vec_dot(const vec2 *u, const vec2 *v) {
 
 [C 语言中的算术受制于许多奇怪的规则](https://en.cppreference.com/w/c/language/operator_arithmetic)，这些规则可能会产生意想不到的或无法实现的结果。[整数提升](https://en.cppreference.com/w/c/language/conversion#Integer_promotions)尤其需要注意。
 
-可以参考[Nayuki’s summary of C integer rules](https://www.nayuki.io/page/summary-of-c-cpp-integer-rules)。
+可以参考[Nayuki's summary of C integer rules](https://www.nayuki.io/page/summary-of-c-cpp-integer-rules)。
 
 ### 无符号 char
 

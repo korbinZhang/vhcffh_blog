@@ -8,7 +8,7 @@
       int i;
     }
     $ gcc -fsyntax-only foo.c
-    foo.c:4:1: error: expected identifier or ‘(’ at end of input
+    foo.c:4:1: error: expected identifier or '(' at end of input
 
 ## 技巧
 

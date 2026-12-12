@@ -39,7 +39,7 @@ Loss(Y,\hat Y) = -\sum_{i=1}^ny_i*\ln(\hat y_i)\tag{4}
 
 ## Softmax的偏导
 
-求$\hat y_i​$对$z_i​$的偏导,根据{2}可得:
+求$\hat y_i$对$z_i$的偏导,根据{2}可得:
 
 求$\hat Y$对$Z$的偏导([向量对向量求导](./hexo-矩阵中的求导)
 
