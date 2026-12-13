@@ -1,8 +1,6 @@
 import * as path from 'node:path';
 import { defineConfig } from '@rspress/core';
-import { pluginLlms } from '@rspress/plugin-llms';
 import { pluginRss } from '@rspress/plugin-rss';
-import { pluginSitemap } from '@rspress/plugin-sitemap';
 import { pluginBlogList } from 'rspress-plugin-blog-list';
 import { pluginGiscus } from 'rspress-plugin-giscus';
 import ga from 'rspress-plugin-google-analytics';
@@ -27,14 +25,12 @@ export default defineConfig({
     '<link rel="manifest" href="/site.webmanifest">',
     '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3597458182538053" crossorigin="anonymous"></script>',
   ],
+  llms: true,
   themeConfig: {
     enableScrollToTop: true,
   },
   plugins: [
     katex(),
-    pluginSitemap({
-      siteUrl: 'https://www.vhcffh.com',
-    }),
     ga({ id: `G-D9NXKT8Z3L` }),
     mermaid(),
     pluginRss({
@@ -47,7 +43,6 @@ export default defineConfig({
       },
     }),
     pluginBlogList(),
-    pluginLlms({ mdFiles: { mdxToMd: true } }),
     pluginGiscus({
       repo: 'korbinZhang/blog-giscus',
       repoId: 'R_kgDOTN6hGw',
@@ -60,5 +55,4 @@ export default defineConfig({
     cleanUrls: true,
   },
   outDir: 'dist',
-  globalStyles: path.join(__dirname, 'tailwind.css'),
 });
