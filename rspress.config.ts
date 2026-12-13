@@ -28,6 +28,7 @@ export default defineConfig({
   llms: true,
   themeConfig: {
     enableScrollToTop: true,
+    llmsUI: false,
   },
   plugins: [
     katex(),
