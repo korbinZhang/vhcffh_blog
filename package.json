@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "rspress build",
+    "new": "node scripts/blog.mjs",
     "check": "biome check --write",
     "dev": "rspress dev",
     "format": "biome format --write",
