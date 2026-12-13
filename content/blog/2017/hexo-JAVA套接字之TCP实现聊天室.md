@@ -1,8 +1,10 @@
 ---
+title: JAVA套接字之TCP实现聊天室
 date: 2017-08-10
 tags: ["Java", "TCP", "Socket"]
-title: JAVA套接字之TCP实现聊天室
 description: 本文通过Java套接字（Socket）和多线程技术，实现了一个功能完整的TCP聊天室。文章详细展示了客户端和服务器端的代码。客户端设计了两个线程，分别负责向服务器发送消息和监听并显示来自服务器的消息。服务器端则更为复杂，由主类监听客户端连接请求，并为每个连接创建一个独立的`ServerThread`线程进行处理，同时还有一个`PrintOutThread`线程专门负责将消息队列中的信息广播给所有在线用户，支持多人随时加入和退出。
+sidebar: false
+outline: false
 ---
 
 java实现聊天室,通过多线程实现随时加入,随时退出

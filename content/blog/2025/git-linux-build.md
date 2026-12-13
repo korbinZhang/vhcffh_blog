@@ -1,8 +1,10 @@
 ---
-date: 2025-03-04
 title: Git下载构建Linux
-description: 本文介绍了从Git下载、配置、编译并运行最新Linux内核的全过程。内容涵盖了使用`git clone`获取源码，通过`make menuconfig`进行配置，以及交叉编译arm64内核的步骤。文章还解决了内核启动时因缺少根文件系统而导致的"Kernel panic"问题，并演示了如何制作并挂载一个简单的initramfs。
+date: 2025-03-04
 tags: ["Git", "Linux", "QEMU"]
+description: 本文介绍了从Git下载、配置、编译并运行最新Linux内核的全过程。内容涵盖了使用`git clone`获取源码，通过`make menuconfig`进行配置，以及交叉编译arm64内核的步骤。文章还解决了内核启动时因缺少根文件系统而导致的"Kernel panic"问题，并演示了如何制作并挂载一个简单的initramfs。
+sidebar: false
+outline: false
 ---
 
 在本文中，我将介绍如何使用 Git 从官方仓库下载最新版 Linux 内核源码，然后进行配置、编译构建并安装。无论你是开发者、系统管理员还是 Linux 爱好者，这篇文章都能为你提供详细的步骤。

@@ -1,8 +1,10 @@
 ---
-date: 2024-07-06
 title: FreshRSS 重置密码
-description: 本文介绍了如何重置FreshRSS的用户密码。由于密码Hash存储在配置文件中，可通过Python的`bcrypt`库生成一个新的Hash值，替换掉`<freshrss-root>/data/users/<user-name>/config.php`文件中的旧`passwordHash`，即可用新密码登录。
+date: 2024-07-06
 tags: ["FreshRSS", "Password"]
+description: 本文介绍了如何重置FreshRSS的用户密码。由于密码Hash存储在配置文件中，可通过Python的`bcrypt`库生成一个新的Hash值，替换掉`<freshrss-root>/data/users/<user-name>/config.php`文件中的旧`passwordHash`，即可用新密码登录。
+sidebar: false
+outline: false
 ---
 
 FreshRSS 的用户密码没有存储在数据库中

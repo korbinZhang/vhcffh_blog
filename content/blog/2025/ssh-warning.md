@@ -1,7 +1,9 @@
 ---
-date: 2025-11-21
 title: ssh连接时出现警告
+date: 2025-11-21
 tags: ["SSH", "Security", "Linux"]
+sidebar: false
+outline: false
 ---
 
 升级最新版本的ssh(10.0)后，连接服务器时会出现警告：

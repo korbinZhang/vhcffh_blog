@@ -1,8 +1,10 @@
 ---
-date: 2026-02-09
 title: Linux自动挂载硬盘并共享
-description: 记录Linux下自动挂载硬盘，并通过smb共享到局域网的方法。
+date: 2026-02-09
 tags: ["Linux", "Samba", "SMB", "Mount"]
+description: 记录Linux下自动挂载硬盘，并通过smb共享到局域网的方法。
+sidebar: false
+outline: false
 ---
 
 记录linux下自动挂载硬盘，并通过smb共享到网络中。

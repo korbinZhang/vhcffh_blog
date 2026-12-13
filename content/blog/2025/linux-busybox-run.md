@@ -1,8 +1,10 @@
 ---
-date: 2025-03-11
 title: qemu 运行 busybox
-description: 本文介绍了如何编译BusyBox并将其作为根文件系统，通过QEMU运行自定义编译的Linux内核。内容涵盖了下载BusyBox源码、配置静态编译、解决编译错误、打包生成initramfs.cpio.gz文件，以及最终使用QEMU加载内核和根文件系统的完整命令和步骤。
+date: 2025-03-11
 tags: ["Linux", "BusyBox", "QEMU"]
+description: 本文介绍了如何编译BusyBox并将其作为根文件系统，通过QEMU运行自定义编译的Linux内核。内容涵盖了下载BusyBox源码、配置静态编译、解决编译错误、打包生成initramfs.cpio.gz文件，以及最终使用QEMU加载内核和根文件系统的完整命令和步骤。
+sidebar: false
+outline: false
 ---
 
 在[上篇文章](./git-linux-build.md)中，通过编译linux内核，编写简单的C程序，实现基于内核运行程序。本篇文章实现在linux内核上运行busybox。

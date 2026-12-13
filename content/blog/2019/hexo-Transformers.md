@@ -1,8 +1,10 @@
 ---
+title: Transformers
 date: 2019-12-21
 tags: ["Transformers", "PyTorch", "NLP"]
-title: Transformers
 description: 本文介绍了Hugging Face的Transformers库，一个强大的Python库，提供了BERT、GPT-2等多种预训练模型用于NLU和NLG任务。文章概述了该库的特点，列举了其支持的多种主流模型，并详细说明了库的核心使用方法，包括模型（Model）、配置（Config）和分词器（Tokenizer）三个主要类。最后通过一个BERT的实例，展示了如何加载模型、处理文本输入以及进行预测。
+sidebar: false
+outline: false
 ---
 
 [transformers](https://github.com/huggingface/transformers)（与*pytorch-transformers*和*pytorch-pretrained-bert*相似）是python的一个库，它提供了用于自然语言理解(NLU)和自然语言生成(NLG)的多种预训练模型（BERT，GPT-2，RoBERTa，XLM，DistilBert，XLNet.....），为100多种语言提供了超过32种的预训练模型，并实现Tensorflow

@@ -3,6 +3,7 @@ title: C++ numeric 中的算法
 date: 2025-08-14
 tags: [C++, STL, numeric, C++17]
 description: 对C++标准库numeric头文件中实现的算法进行总结，包括accumulate, reduce, inner_product, transform_reduce, partial_sum, inclusive_scan, exclusive_scan, adjacent_difference, iota, gcd, lcm
+sidebar: false
 outline: true
 ---
 

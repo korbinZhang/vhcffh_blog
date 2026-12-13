@@ -1,8 +1,10 @@
 ---
-date: 2025-05-15
 title: Hugging Face 模型简介
-description: "本文是一份Hugging Face模型格式加载与推理指南。内容按文件类型分类，详细说明了PyTorch(.bin)、Safetensors、TensorFlow(.h5)、ONNX、GGUF等多种模型格式的加载方式和推理方法，并为每种格式提供了具体的代码示例，帮助开发者快速上手使用不同框架的模型。"
+date: 2025-05-15
 tags: ["Hugging Face", "Model", "PyTorch", "TensorFlow"]
+description: "本文是一份Hugging Face模型格式加载与推理指南。内容按文件类型分类，详细说明了PyTorch(.bin)、Safetensors、TensorFlow(.h5)、ONNX、GGUF等多种模型格式的加载方式和推理方法，并为每种格式提供了具体的代码示例，帮助开发者快速上手使用不同框架的模型。"
+sidebar: false
+outline: false
 ---
 
 下面是 Hugging Face 上各种**模型格式对应的加载方式和推理方法**，本文按文件类型分类说明，并给出具体代码示例：

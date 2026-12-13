@@ -1,8 +1,10 @@
 ---
+title: powershell卸载自带应用
 date: 2017-09-01
 tags: ["Powershell", "Windows"]
-title: powershell卸载自带应用
 description: 本文提供了一系列实用的PowerShell命令，用于卸载Windows系统中自带的应用程序，帮助用户清理和简化系统。文章首先给出了一个可以一次性卸载当前用户所有自带应用的通用命令。随后，详细列举了针对特定应用的卸载命令，例如OneNote、3D应用、相机、邮件和日历、Groove音乐、人脉、照片以及Xbox等，方便用户根据自己的需求选择性地移除不需要的预装软件。
+sidebar: false
+outline: false
 ---
 
 通过powershell卸载windows自带应用

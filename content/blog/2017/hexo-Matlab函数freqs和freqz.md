@@ -1,8 +1,10 @@
 ---
+title: Matlab函数freqs和freqz
 date: 2017-08-09
 tags: ["Matlab", "freqs", "freqz"]
-title: Matlab函数freqs和freqz
 description: 本文详细介绍了Matlab中两个用于分析滤波器频率响应的重要函数：`freqs`和`freqz`。文章首先讲解了`freqs`函数，它用于计算和绘制模拟滤波器（连续系统）的复频域响应，并给出了一个具体的传递函数示例。接着，文章介绍了`freqz`函数，该函数专门用于求解和绘制离散时间系统的频率响应特性，并说明了其不同的调用格式以及如何绘制幅频和相频特性曲线。
+sidebar: false
+outline: false
 ---
 
 ## 1.freqs

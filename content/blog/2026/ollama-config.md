@@ -1,8 +1,10 @@
 ---
-date: 2026-04-24
-description: 记录ollama服务配置及问题排查方法。
 title: ollama 使用记录
+date: 2026-04-24
 tags: ["Ollama", "LLM", "Config"]
+description: 记录ollama服务配置及问题排查方法。
+sidebar: false
+outline: false
 ---
 
 1. 修改监听IP
