@@ -1,6 +1,7 @@
 import * as path from 'node:path';
 import { defineConfig } from '@rspress/core';
 import { pluginTailwindcss } from '@rsbuild/plugin-tailwindcss';
+import { pluginSass } from '@rsbuild/plugin-sass';
 import { pluginRss } from '@rspress/plugin-rss';
 import { pluginBlogList } from 'rspress-plugin-blog-list';
 import { pluginGiscus } from 'rspress-plugin-giscus';
@@ -12,7 +13,7 @@ export default defineConfig({
   root: path.join(__dirname, 'content'),
   globalStyles: path.join(__dirname, 'tailwind.css'),
   builderConfig: {
-    plugins: [pluginTailwindcss()],
+    plugins: [pluginTailwindcss(), pluginSass()],
   },
   logo: {
     light: '/favicon-32x32.png',
