@@ -1,5 +1,6 @@
 import * as path from 'node:path';
 import { defineConfig } from '@rspress/core';
+import { pluginTailwindcss } from '@rsbuild/plugin-tailwindcss';
 import { pluginRss } from '@rspress/plugin-rss';
 import { pluginBlogList } from 'rspress-plugin-blog-list';
 import { pluginGiscus } from 'rspress-plugin-giscus';
@@ -9,6 +10,10 @@ import mermaid from 'rspress-plugin-mermaid';
 
 export default defineConfig({
   root: path.join(__dirname, 'content'),
+  globalStyles: path.join(__dirname, 'tailwind.css'),
+  builderConfig: {
+    plugins: [pluginTailwindcss()],
+  },
   logo: {
     light: '/favicon-32x32.png',
     dark: '/favicon-32x32.png',
