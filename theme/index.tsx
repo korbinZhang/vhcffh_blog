@@ -7,7 +7,6 @@ import {
   useSidebar,
 } from '@rspress/core/runtime';
 import {
-  Layout as OriginalLayout,
   type LayoutProps,
   Link,
   renderInlineMarkdown,
@@ -72,19 +71,5 @@ function MinimalBreadcrumb() {
       ) : null}
       <span aria-current="page">{page.title}</span>
     </nav>
-  );
-}
-
-export function Layout(props: LayoutProps) {
-  return (
-    <OriginalLayout
-      {...props}
-      beforeDocContent={
-        <>
-          <MinimalBreadcrumb />
-          {props.beforeDocContent}
-        </>
-      }
-    />
   );
 }
