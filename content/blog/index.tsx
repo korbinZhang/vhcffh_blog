@@ -52,9 +52,9 @@ const BlogLi = (page: PageInfo) => {
 
   return (
     <li key={href}>
-      <a href={href} className='flex justify-between'>
-        <span>{title}</span>
-        <span>{formatLocalDateTime(date)}</span>
+      <a href={href} className='flex justify-between flex-nowrap'>
+        <span className='whitespace-nowrap overflow-hidden text-ellipsis'>{title}</span>
+        <span className='whitespace-nowrap'>{formatLocalDateTime(date)}</span>
       </a>
     </li>
   );
